@@ -1,0 +1,1 @@
+import SwiftDataimport Foundation@Modelclass WorkoutModel {    var name: String    var state: String    var date: String = ""    @Relationship(deleteRule: .cascade, inverse: \ExerciseModel.workout)    var exercises: [ExerciseModel] = []        init(name: String = "", state: String = "") {        self.name = name        self.state = state    }}
